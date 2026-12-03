@@ -1,5 +1,14 @@
 [
-  { "name": "1-race.jpg", "query": "" },
-  { "name": "2-countdown.jpg", "query": "" },
-  { "name": "3-finish.jpg", "query": "" }
+  {
+    "name": "1-race.png",
+    "query": "?demo=1&t=42"
+  },
+  {
+    "name": "2-countdown.png",
+    "query": ""
+  },
+  {
+    "name": "3-finish.png",
+    "query": "?demo=1&t=260"
+  }
 ]

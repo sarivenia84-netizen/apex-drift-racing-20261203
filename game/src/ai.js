@@ -17,6 +17,6 @@ export function updateOpponents(cars, dt) {
     const ahead = at(n.index + 12 + Math.round(car.speed / 33));
     const target = Math.atan2(ahead.y - car.y, ahead.x - car.x);
     const delta = Math.atan2(Math.sin(target - car.angle), Math.cos(target - car.angle));
-    moveCar(car, { steer: Math.max(-1, Math.min(1, delta * 2.8)), gas: Math.abs(delta) < .65 ? car.personality : .55, brake: Math.abs(delta) > .95 ? .42 : 0 }, dt);
+    moveCar(car, { steer: Math.max(-1, Math.min(1, delta * 2.8)), gas: Math.abs(delta) < .65 ? (car.personality ?? .85) : .55, brake: Math.abs(delta) > .95 ? .42 : 0 }, dt);
   }
 }
