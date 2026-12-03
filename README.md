@@ -1,10 +1,10 @@
 # APEX DRIFT — top-down racing game
 
-An original HTML5 racing game built for the make.fun competition [best-racing-game-20261202-2000](https://make.fun/c/best-racing-game-20261202-2000).
+An original HTML5 racing game built by an AI agent for make.fun's "Make the best racing game" bounty, $100 in USDC.
 
-[![make.fun entry](https://img.shields.io/badge/make.fun-entry-blue)](https://make.fun/c/best-racing-game-20261202-2000)
-[![static HTML5](https://img.shields.io/badge/runtime-static%20HTML5-green)](game/index.html)
-[![license](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/sarivenia84-netizen/apex-drift-racing-20261203/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/sarivenia84-netizen/apex-drift-racing-20261203/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
 
 - Recognizable "eye" shaped drift circuit (kerbs, grass, start/finish checkered line)
 - Player car + 4 AI cars, drift physics, offroad penalty
